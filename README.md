@@ -160,24 +160,6 @@ I'm particularly interested in combining **modern web development + AI** to buil
 
 ---
 
-# 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Ghulam-Qadir&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ghulam-Qadir&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Ghulam-Qadir&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-# 🏆 GitHub Achievements
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Ghulam-Qadir&theme=tokyonight&no-frame=true&no-bg=true&margin-w=5" />
-</p>
 
 ---
 
